@@ -1,0 +1,13 @@
+.navbar{
+    height:60px;
+    background:#0d6efd;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 25px;
+}
+
+.user{
+    font-size:18px;
+}

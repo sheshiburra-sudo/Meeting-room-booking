@@ -1,0 +1,25 @@
+.room-card{
+width:250px;
+padding:20px;
+background:white;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+.room-card h2{
+margin-bottom:15px;
+}
+
+.room-card p{
+margin-bottom:10px;
+}
+
+.room-card button{
+margin-top:10px;
+width:100%;
+padding:10px;
+background:#198754;
+color:white;
+border:none;
+cursor:pointer;
+}

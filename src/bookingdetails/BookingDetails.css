@@ -1,0 +1,28 @@
+.details-container{
+    display:flex;
+}
+
+.details-content{
+    flex:1;
+    padding:30px;
+    background:#f5f5f5;
+    min-height:100vh;
+}
+
+.detail-card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px #ccc;
+}
+
+.detail-grid{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(220px, 1fr));
+    gap:10px 24px;
+}
+
+.detail-grid p{
+    margin:0;
+}

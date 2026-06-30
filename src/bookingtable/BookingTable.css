@@ -1,0 +1,39 @@
+.booking-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:30px;
+    background:white;
+}
+
+.booking-table th,
+.booking-table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+.booking-table th{
+    background:#0d6efd;
+    color:white;
+}
+
+.booking-table button{
+    color:white;
+    border:none;
+    padding:8px 10px;
+    cursor:pointer;
+    border-radius:8px;
+    margin:0 3px;
+}
+
+.booking-table .view-btn {
+    background:#0d6efd;
+}
+
+.booking-table .edit-btn {
+    background:#198754;
+}
+
+.booking-table .delete-btn {
+    background:#dc3545;
+}
